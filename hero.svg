@@ -123,7 +123,7 @@ text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
 <!-- Stats cards -->
 <g class="pc" style="animation-delay:2.8s">
   <rect x="48" y="330" width="110" height="50" rx="10" fill="rgba(255,255,255,.03)" stroke="#2a2a2a"/>
-  <text x="64" y="358" font-size="22" font-weight="bold" fill="#e2383f">47</text>
+  <text x="64" y="358" font-size="22" font-weight="bold" fill="#e2383f">49</text>
   <text x="64" y="374" font-size="9" fill="#6b7280" letter-spacing="1.2">REPOS</text>
 </g>
 <g class="pc" style="animation-delay:3s">
